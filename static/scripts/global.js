@@ -4260,35 +4260,46 @@
     const closeCondition = button.getAttribute("data-close-condition");
     if (!id || button.classList.contains("init"))
       return;
+    const buttonSelector = '.js-toggle-view-button[data-id="'.concat(id, '"]');
+    const blockSelector = '.js-toggle-view-block[data-id="'.concat(id, '"]');
+    const hoverRegion = button.closest("[data-open-on-hover]");
+    const hoverSupported = hoverRegion && window.PointerEvent && window.getComputedStyle(hoverRegion).getPropertyValue("--menu-hover-managed").trim() === "1";
+    const hoverMedia = hoverSupported && window.matchMedia("(min-width: 1200px) and (hover: hover) and (pointer: fine)");
+    let pinned = false;
     button.classList.add("init");
-    button.addEventListener("click", () => {
-      toggle(id, !button.classList.contains("active"));
+    button.addEventListener("click", (event) => {
+      const hoverClick = event.detail > 0 && (hoverMedia == null ? void 0 : hoverMedia.matches) && hoverRegion.matches(":hover");
+      pinned = hoverClick ? !pinned : !button.classList.contains("active");
+      toggle(pinned);
     });
-    if (!closeCondition || window.matchMedia(closeCondition).matches) {
-      window.project.onClick.push((target) => {
-        if (!target.closest('.js-toggle-view-button[data-id="' + id + '"]') && !target.closest('.js-toggle-view-block[data-id="' + id + '"]')) {
-          toggle(id);
-        }
-        ;
+    if (hoverSupported) {
+      hoverRegion.addEventListener("pointerenter", (event) => {
+        if (event.pointerType === "mouse" && hoverMedia.matches)
+          toggle(true);
       });
+      hoverRegion.addEventListener("pointerleave", () => {
+        if (!pinned && button.classList.contains("active"))
+          toggle(false);
+      });
+      hoverRegion.setAttribute("data-hover-managed", "");
     }
-    function toggle(id2, isActivation = false) {
-      const buttons = document.querySelectorAll('.js-toggle-view-button[data-id="' + id2 + '"]');
-      const blocks = document.querySelectorAll('.js-toggle-view-block[data-id="' + id2 + '"]');
-      buttons.forEach((button2) => {
-        if (isActivation) {
-          button2.classList.add("active");
-        } else {
-          button2.classList.remove("active");
-        }
+    window.project.onClick.push((target) => {
+      var _a, _b;
+      if (target && (closeCondition && !window.matchMedia(closeCondition).matches || ((_a = target.closest) == null ? void 0 : _a.call(target, buttonSelector)) || ((_b = target.closest) == null ? void 0 : _b.call(target, blockSelector))))
+        return;
+      const blocks = document.querySelectorAll(blockSelector);
+      const restoreFocus = !target && button.classList.contains("active") && Array.from(blocks).some((block) => block.contains(document.activeElement));
+      pinned = false;
+      toggle(false, blocks);
+      if (restoreFocus)
+        button.focus();
+    });
+    function toggle(isActive, blocks = document.querySelectorAll(blockSelector)) {
+      document.querySelectorAll(buttonSelector).forEach((trigger) => {
+        trigger.classList.toggle("active", isActive);
+        trigger.setAttribute("aria-expanded", String(isActive));
       });
-      blocks.forEach((block) => {
-        if (isActivation) {
-          block.classList.add("active");
-        } else {
-          block.classList.remove("active");
-        }
-      });
+      blocks.forEach((block) => block.classList.toggle("active", isActive));
     }
   };
   var bindToggleBlocks = () => {

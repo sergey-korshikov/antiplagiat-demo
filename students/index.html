@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/antiplagiat-demo/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/antiplagiat-demo/favicon-16x16.png">
   <link href="/antiplagiat-demo/static/styles/old.css?v=27d2fa9a1ce6" type="text/css" rel="stylesheet" />
-  <link href="/antiplagiat-demo/static/styles/global-old.min.css?v=f85a0c3718c6" type="text/css" rel="stylesheet" />
+  <link href="/antiplagiat-demo/static/styles/global-old.min.css?v=897717213076" type="text/css" rel="stylesheet" />
   
   
   <title>Антиплагиат онлайн ⚡: бесплатно проверить текст на плагиат, генерацию ИИ и уникальность</title>
@@ -23,22 +23,22 @@
       <img src="/antiplagiat-demo/static/images/icons/logo.svg" alt="Антиплагиат онлайн⚡: бесплатно проверить текст на плагиат, генерацию ИИ и уникальность" fetchpriority="high" loading="eager" height="48" width="40">
     </a>
 
-    <nav class="headerPage__menu js-toggle-view-block" data-id="header-mobile-burger-menu">
+    <nav class="headerPage__menu js-toggle-view-block" id="header-mobile-burger-menu" data-id="header-mobile-burger-menu">
       <a class="headerPage__check headerPage__check_mobile customButton customButton_main _middle" href="https://users.antiplagiat.ru/" target="_blank" rel="nofollow">Проверить документ</a>
 
       <ul class="navMenu">
         <li>
           <a class="navMenu__link" href="https://antiplagiat.ru/private/">Частным пользователям</a>
         </li>
-        <li>
-          <button class="navMenu__button js-toggle-view-button" type="button" data-id="header-menu-inside-1" data-close-condition="(min-width: 1200px)">
+        <li data-open-on-hover>
+          <button class="navMenu__button js-toggle-view-button" type="button" aria-expanded="false" aria-controls="header-menu-inside-1" data-id="header-menu-inside-1" data-close-condition="(min-width: 1200px)">
             <span>Бизнесу</span>
             <svg viewBox="0 0 12 12" width="12" height="12">
               <use href="/antiplagiat-demo/static/images/icons/sprite.svg#arrow"></use>
             </svg>
           </button>
 
-          <div class="navMenu__inside js-toggle-view-block" data-id="header-menu-inside-1">
+          <div class="navMenu__inside js-toggle-view-block" id="header-menu-inside-1" data-id="header-menu-inside-1">
             <ul>
               <li>
                 <a class="navMenu__link" href="https://antiplagiat.ru/corporate/">Для бизнеса</a>
@@ -86,12 +86,12 @@
 
     <a class="headerPage__check headerPage__check_desktop customButton customButton_main _middle" href="https://users.antiplagiat.ru/" target="_blank" rel="nofollow">Проверить документ</a>
 
-    <div class="headerPage__lang languageSelect">
-      <button class="languageSelect__button js-toggle-view-button" type="button" aria-label="Изменить язык" data-id="header-language">
+    <div class="headerPage__lang languageSelect" data-open-on-hover>
+      <button class="languageSelect__button js-toggle-view-button" type="button" aria-label="Изменить язык" aria-expanded="false" aria-controls="header-language" data-id="header-language">
         <img src="/antiplagiat-demo/static/images/lang/rus.png" alt="Русский язык" fetchpriority="high" loading="eager" height="20" width="24">
       </button>
 
-      <div class="languageSelect__list js-toggle-view-block" data-id="header-language">
+      <div class="languageSelect__list js-toggle-view-block" id="header-language" data-id="header-language">
         <ul>
           <li>
             <a class="languageSelect__link active" href="/antiplagiat-demo/">
@@ -127,7 +127,7 @@
       </div>
     </div>
 
-    <button class="headerPage__burger js-toggle-view-button" type="button" aria-label="Открыть меню" data-id="header-mobile-burger-menu">
+    <button class="headerPage__burger js-toggle-view-button" type="button" aria-label="Меню" aria-expanded="false" aria-controls="header-mobile-burger-menu" data-id="header-mobile-burger-menu">
       <svg viewBox="0 0 24 24" width="24" height="24">
         <use href="/antiplagiat-demo/static/images/icons/sprite.svg#burger"></use>
       </svg>
@@ -678,22 +678,22 @@
 
         <div class="quiz__question">Вы&nbsp;формулируете тему и&nbsp;план исследования. Как правильно использовать&nbsp;ИИ на&nbsp;этом этапе?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-1" value="option-1"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Попросить ИИ&nbsp;подобрать тему целиком и&nbsp;просто согласовать её&nbsp;с&nbsp;руководителем&nbsp;&mdash; так быстрее</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-1" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Скопировать готовый план из&nbsp;ответа&nbsp;ИИ без изменений&nbsp;&mdash; раз он&nbsp;логичный, зачем переделывать</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-1" value="option-3" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>Обсудить с&nbsp;ИИ&nbsp;2-3 варианта формулировок и&nbsp;направлений, но&nbsp;самостоятельно выбрать и&nbsp;обосновать итоговую тему и&nbsp;план</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-1" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Не&nbsp;упоминать руководителю, что использовали&nbsp;ИИ при формулировке темы</span>
             <i></i>
@@ -724,22 +724,22 @@
 
         <div class="quiz__question">ИИ&nbsp;предложил несколько источников и&nbsp;цитат для литературного обзора. Что нужно сделать перед тем, как включить их&nbsp;в&nbsp;текст?</div>
 
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-2" value="option-1" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>Ничего&nbsp;&mdash; если&nbsp;ИИ их&nbsp;назвал, значит, они существуют</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-2" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Проверить каждый источник и&nbsp;цитату самостоятельно&nbsp;&mdash; модели нередко &laquo;придумывают&raquo; несуществующие ссылки</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-2" value="option-3"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Указать в&nbsp;списке литературы &laquo;по&nbsp;данным&nbsp;ИИ&raquo; вместо реальных выходных данных</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-2" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Заменить все найденные&nbsp;ИИ источники на&nbsp;случайные, чтобы не&nbsp;зависеть от&nbsp;него</span>
             <i></i>
@@ -770,22 +770,22 @@
 
         <div class="quiz__question">Руководитель прислал комментарии к&nbsp;главе. Зачем сохранять черновики и&nbsp;историю переписки, а&nbsp;не&nbsp;только финальный текст?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-3" value="option-1"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Это не&nbsp;нужно&nbsp;&mdash; важен только последний вариант работы</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-3" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Это защищает вас: при вопросах о&nbsp;происхождении текста вы&nbsp;сможете показать процесс работы над ним</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-3" value="option-3" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>Это требуется только тем, кто пишет работу полностью с&nbsp;помощью&nbsp;ИИ</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-3" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Чтобы при необходимости выдать более раннюю версию за&nbsp;финальную</span>
             <i></i>
@@ -816,22 +816,22 @@
 
         <div class="quiz__question">На&nbsp;каком этапе подготовки ВКР использование&nbsp;ИИ считается наиболее безопасным и&nbsp;допустимым практически без ограничений?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-4" value="option-1"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>При формулировании выводов и&nbsp;научной новизны работы</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-4" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>При написании анализа собственных экспериментальных данных</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-4" value="option-3" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>При оформлении работы по&nbsp;ГОСТ и&nbsp;требованиям вуза&nbsp;&mdash; форматировании ссылок, структуры, стиля</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-4" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>При написании введения с&nbsp;обоснованием актуальности темы</span>
             <i></i>
@@ -862,22 +862,22 @@
 
         <div class="quiz__question">Правила вуза требуют декларировать использование ИИ. Как правильно это сделать?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-5" value="option-1"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Ничего не&nbsp;указывать&nbsp;&mdash; если работа хорошая, это не&nbsp;имеет значения</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-5" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Написать общую фразу &laquo;использовались современные технологии&raquo; без деталей</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-5" value="option-3" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>Указать конкретный инструмент, его версию и&nbsp;то, для каких задач он&nbsp;применялся</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-5" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Указать, что&nbsp;ИИ не&nbsp;использовался, даже если он&nbsp;применялся для проверки грамматики</span>
             <i></i>
@@ -908,22 +908,22 @@
 
         <div class="quiz__question">Перед защитой вы&nbsp;тренируетесь отвечать на&nbsp;вопросы комиссии с&nbsp;помощью ИИ. В&nbsp;чём главная цель этой тренировки?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-6" value="option-1"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Заучить наизусть готовые ответы, сгенерированные&nbsp;ИИ, слово в&nbsp;слово</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-6" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Потренировать формулировки, но&nbsp;по-настоящему понимать тему и&nbsp;объяснять аргументы своими словами</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-6" value="option-3" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>Переложить на&nbsp;ИИ ответственность за&nbsp;возможные ошибки в&nbsp;ответах на&nbsp;защите</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-6" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Использовать ИИ&nbsp;во&nbsp;время самой защиты, чтобы отвечать на&nbsp;вопросы в&nbsp;реальном времени</span>
             <i></i>
@@ -954,22 +954,22 @@
 
         <div class="quiz__question">Университеты мира по-разному регулируют использование ИИ&nbsp;&mdash; от&nbsp;строгого контроля до&nbsp;гибкой интеграции. Что общего у&nbsp;всех этих подходов?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-7" value="option-1"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Полный запрет любого использования&nbsp;ИИ студентами</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-7" value="option-2"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Ответственность студента за&nbsp;содержание работы, требование прозрачности и&nbsp;запрет на&nbsp;замену мышления&nbsp;ИИ</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-7" value="option-3" data-true data-explanation-text="ИИ&nbsp;подсказывает направления, но&nbsp;тему, цель и&nbsp;задачи вы&nbsp;должны уметь обосновать сами">
             <span>Разрешение использовать&nbsp;ИИ для написания работы полностью, если это признано в&nbsp;тексте</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-7" value="option-4"  data-explanation-text="Это &laquo;галлюцинации&raquo; моделей&nbsp;&mdash; за&nbsp;точность фактов и&nbsp;ссылок всегда отвечает автор">
             <span>Отсутствие общих принципов&nbsp;&mdash; каждый вуз действует независимо</span>
             <i></i>
@@ -1322,7 +1322,7 @@
   </div>
 </div>
   
-  <script type="text/javascript" src="/antiplagiat-demo/static/scripts/global.min.js?v=0c43b287d5d4"></script>
+  <script type="text/javascript" src="/antiplagiat-demo/static/scripts/global.min.js?v=18f3a575582b"></script>
 
             <script type="text/javascript" src="/antiplagiat-demo/static/scripts/page-ai.min.js?v=7607f567bc57"></script>
       </body>

@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/antiplagiat-demo/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/antiplagiat-demo/favicon-16x16.png">
   <link href="/antiplagiat-demo/static/styles/old.css?v=27d2fa9a1ce6" type="text/css" rel="stylesheet" />
-  <link href="/antiplagiat-demo/static/styles/global-old.min.css?v=f85a0c3718c6" type="text/css" rel="stylesheet" />
+  <link href="/antiplagiat-demo/static/styles/global-old.min.css?v=897717213076" type="text/css" rel="stylesheet" />
   
   
   <title>Антиплагиат онлайн ⚡: бесплатно проверить текст на плагиат, генерацию ИИ и уникальность</title>
@@ -23,22 +23,22 @@
       <img src="/antiplagiat-demo/static/images/icons/logo.svg" alt="Антиплагиат онлайн⚡: бесплатно проверить текст на плагиат, генерацию ИИ и уникальность" fetchpriority="high" loading="eager" height="48" width="40">
     </a>
 
-    <nav class="headerPage__menu js-toggle-view-block" data-id="header-mobile-burger-menu">
+    <nav class="headerPage__menu js-toggle-view-block" id="header-mobile-burger-menu" data-id="header-mobile-burger-menu">
       <a class="headerPage__check headerPage__check_mobile customButton customButton_main _middle" href="https://users.antiplagiat.ru/" target="_blank" rel="nofollow">Проверить документ</a>
 
       <ul class="navMenu">
         <li>
           <a class="navMenu__link" href="https://antiplagiat.ru/private/">Частным пользователям</a>
         </li>
-        <li>
-          <button class="navMenu__button js-toggle-view-button" type="button" data-id="header-menu-inside-1" data-close-condition="(min-width: 1200px)">
+        <li data-open-on-hover>
+          <button class="navMenu__button js-toggle-view-button" type="button" aria-expanded="false" aria-controls="header-menu-inside-1" data-id="header-menu-inside-1" data-close-condition="(min-width: 1200px)">
             <span>Бизнесу</span>
             <svg viewBox="0 0 12 12" width="12" height="12">
               <use href="/antiplagiat-demo/static/images/icons/sprite.svg#arrow"></use>
             </svg>
           </button>
 
-          <div class="navMenu__inside js-toggle-view-block" data-id="header-menu-inside-1">
+          <div class="navMenu__inside js-toggle-view-block" id="header-menu-inside-1" data-id="header-menu-inside-1">
             <ul>
               <li>
                 <a class="navMenu__link" href="https://antiplagiat.ru/corporate/">Для бизнеса</a>
@@ -86,12 +86,12 @@
 
     <a class="headerPage__check headerPage__check_desktop customButton customButton_main _middle" href="https://users.antiplagiat.ru/" target="_blank" rel="nofollow">Проверить документ</a>
 
-    <div class="headerPage__lang languageSelect">
-      <button class="languageSelect__button js-toggle-view-button" type="button" aria-label="Изменить язык" data-id="header-language">
+    <div class="headerPage__lang languageSelect" data-open-on-hover>
+      <button class="languageSelect__button js-toggle-view-button" type="button" aria-label="Изменить язык" aria-expanded="false" aria-controls="header-language" data-id="header-language">
         <img src="/antiplagiat-demo/static/images/lang/rus.png" alt="Русский язык" fetchpriority="high" loading="eager" height="20" width="24">
       </button>
 
-      <div class="languageSelect__list js-toggle-view-block" data-id="header-language">
+      <div class="languageSelect__list js-toggle-view-block" id="header-language" data-id="header-language">
         <ul>
           <li>
             <a class="languageSelect__link active" href="/antiplagiat-demo/">
@@ -127,7 +127,7 @@
       </div>
     </div>
 
-    <button class="headerPage__burger js-toggle-view-button" type="button" aria-label="Открыть меню" data-id="header-mobile-burger-menu">
+    <button class="headerPage__burger js-toggle-view-button" type="button" aria-label="Меню" aria-expanded="false" aria-controls="header-mobile-burger-menu" data-id="header-mobile-burger-menu">
       <svg viewBox="0 0 24 24" width="24" height="24">
         <use href="/antiplagiat-demo/static/images/icons/sprite.svg#burger"></use>
       </svg>
@@ -700,22 +700,22 @@
 
         <div class="quiz__question">Что является лучшей альтернативой полному запрету использования&nbsp;ИИ студентами?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-1" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Полностью запретить любые нейросети</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-1" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Разрешить использовать&nbsp;ИИ без ограничений</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-1" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Установить прозрачные правила использования&nbsp;ИИ и&nbsp;заранее донести их&nbsp;до&nbsp;студентов</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-1" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Проверять все работы детектором&nbsp;ИИ</span>
             <i></i>
@@ -749,22 +749,22 @@
 
         <div class="quiz__question">Что обязательно должен сделать студент, если использовал генеративный&nbsp;ИИ при подготовке работы?</div>
 
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-2" value="option-1" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Ничего, если текст получился качественным</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-2" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Сообщить только научному руководителю устно</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-2" value="option-3"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Задекларировать использование&nbsp;ИИ в&nbsp;соответствии с&nbsp;правилами вуза</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-2" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Повысить оригинальность текста</span>
             <i></i>
@@ -798,22 +798,22 @@
 
         <div class="quiz__question">Детектор ИИ&nbsp;показал высокий процент сгенерированного текста. Что следует сделать преподавателю в&nbsp;первую очередь?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-3" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Поставить неудовлетворительную оценку</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-3" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Отклонить работу</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-3" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Провести комплексный анализ работы и&nbsp;при необходимости обсудить её&nbsp;со&nbsp;студентом</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-3" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Передать работу администрации</span>
             <i></i>
@@ -847,22 +847,22 @@
 
         <div class="quiz__question">Почему нельзя полностью доверять результатам детектора&nbsp;ИИ?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-4" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Он&nbsp;работает только с&nbsp;дипломными работами</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-4" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Он&nbsp;оценивает только оригинальность текста</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-4" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Детектор работает вероятностно и&nbsp;не&nbsp;может со&nbsp;100% точностью определить происхождение текста</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-4" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Он&nbsp;анализирует только оформление документа</span>
             <i></i>
@@ -896,22 +896,22 @@
 
         <div class="quiz__question">Какое задание сложнее всего полностью выполнить с&nbsp;помощью генеративного&nbsp;ИИ?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-5" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Написать определение термина</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-5" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Сделать краткий пересказ статьи</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-5" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Проанализировать событие, произошедшее на&nbsp;этой неделе, и&nbsp;связать его с&nbsp;личным опытом</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-5" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Составить план реферата</span>
             <i></i>
@@ -945,22 +945,22 @@
 
         <div class="quiz__question">Почему полезно разбивать курсовую или дипломную работу на&nbsp;этапы?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-6" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Чтобы увеличить количество отчётности</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-6" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Чтобы студент чаще посещал занятия</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-6" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Чтобы оценивать процесс работы и&nbsp;вклад студента, а&nbsp;не&nbsp;только финальный текст</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-6" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Чтобы повысить процент оригинальности</span>
             <i></i>
@@ -994,22 +994,22 @@
 
         <div class="quiz__question">Что преподавателю следует проверить, если детектор отметил фрагменты текста?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-7" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Только процент оригинальности</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-7" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Только объём работы</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-7" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Факты, источники, ссылки, аргументацию и&nbsp;соответствие требованиям задания</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-7" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Только стиль оформления</span>
             <i></i>
@@ -1043,22 +1043,22 @@
 
         <div class="quiz__question">Какое утверждение соответствует принципам академической этики?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-8" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Если текст написан&nbsp;ИИ, автор не&nbsp;несёт ответственности за&nbsp;ошибки</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-8" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Использование ИИ&nbsp;автоматически считается нарушением</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-8" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Независимо от&nbsp;способа создания текста автор отвечает за&nbsp;его содержание, достоверность и&nbsp;корректность использования источников</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-8" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Главное&nbsp;&mdash; получить высокий процент оригинальности</span>
             <i></i>
@@ -1092,22 +1092,22 @@
 
         <div class="quiz__question">Какое утверждение является мифом?</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-9" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Студент должен отвечать за&nbsp;содержание своей работы</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-9" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Использование ИИ&nbsp;должно соответствовать правилам курса</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-9" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Сгенерированный текст можно определить со&nbsp;100%-ой точностью</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-9" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Прозрачные правила эффективнее полного запрета</span>
             <i></i>
@@ -1141,22 +1141,22 @@
 
         <div class="quiz__question">Главная задача преподавателя в&nbsp;эпоху генеративного&nbsp;ИИ заключается в&nbsp;том, чтобы...</div>
 
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-10" value="option-1"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Найти все случаи использования нейросетей</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-10" value="option-2"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Полностью исключить&nbsp;ИИ из&nbsp;обучения</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio quiz__option_true">
+                            <label class="quiz__option quiz__option_radio quiz__option_true">
             <input class="visually-hidden" type="radio" name="step-10" value="option-3" data-true data-explanation-text="Чёткие правила снижают число конфликтов и&nbsp;помогают студентам понимать границы допустимого использования&nbsp;ИИ.">
             <span>Максимально повысить оригинальность всех работ</span>
             <i></i>
           </label>
-                  <label class="quiz__option quiz__option_radio ">
+                            <label class="quiz__option quiz__option_radio ">
             <input class="visually-hidden" type="radio" name="step-10" value="option-4"  data-explanation-text="Срабатывание детектора&nbsp;&mdash; это сигнал к&nbsp;комплексному анализу работы, а&nbsp;не&nbsp;основание для автоматического решения.">
             <span>Оценить, насколько студент действительно понимает материал и&nbsp;какие компетенции у&nbsp;него сформированы</span>
             <i></i>
@@ -1589,7 +1589,7 @@
   </div>
 </div>
   
-  <script type="text/javascript" src="/antiplagiat-demo/static/scripts/global.min.js?v=0c43b287d5d4"></script>
+  <script type="text/javascript" src="/antiplagiat-demo/static/scripts/global.min.js?v=18f3a575582b"></script>
 
             <script type="text/javascript" src="/antiplagiat-demo/static/scripts/page-ai.min.js?v=7607f567bc57"></script>
       </body>

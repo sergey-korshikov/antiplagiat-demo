@@ -2899,13 +2899,13 @@ a#backToTop:disabled i {
   position: relative;
 }
 @media screen and (min-width: 1200px) {
-  .languageSelect:hover .languageSelect__button {
+  .languageSelect:hover:not([data-hover-managed]) .languageSelect__button {
     background: var(--color-blue-hover-light);
   }
-  .languageSelect:hover .languageSelect__button::after {
+  .languageSelect:hover:not([data-hover-managed]) .languageSelect__button::after {
     opacity: 1;
   }
-  .languageSelect:hover .languageSelect__list {
+  .languageSelect:hover:not([data-hover-managed]) .languageSelect__list {
     visibility: visible;
     opacity: 1;
   }
@@ -3042,6 +3042,10 @@ a#backToTop:disabled i {
   outline-offset: 3px;
 }
 
+[data-open-on-hover] {
+  --menu-hover-managed: 1;
+}
+
 .navMenu {
   gap: 24px;
   display: flex;
@@ -3051,11 +3055,16 @@ a#backToTop:disabled i {
   position: relative;
 }
 @media screen and (min-width: 1200px) {
-  .navMenu li:hover .navMenu__button {
+  .navMenu li:hover:not([data-hover-managed]) > .navMenu__button {
     color: var(--color-blue-hover);
   }
-  .navMenu li:hover .navMenu__button svg {
+  .navMenu li:hover:not([data-hover-managed]) > .navMenu__button svg {
     transform: scale(1, -1);
+  }
+  .navMenu li:not([data-hover-managed]) > .navMenu__button:hover ~ .navMenu__inside,
+  .navMenu li:not([data-hover-managed]) > .navMenu__inside:hover {
+    visibility: visible !important;
+    opacity: 1 !important;
   }
 }
 @media screen and (max-width: 1199px) {
@@ -3103,12 +3112,6 @@ a#backToTop:disabled i {
 .navMenu__button svg {
   margin-left: 8px;
   transition: transform 0.2s ease-in-out;
-}
-@media screen and (min-width: 1200px) {
-  .navMenu__button:hover ~ .navMenu__inside {
-    visibility: visible !important;
-    opacity: 1 !important;
-  }
 }
 @media (hover: hover) and (pointer: fine) {
   .navMenu__button:hover {
@@ -3166,13 +3169,10 @@ a#backToTop:disabled i {
     visibility: hidden;
     opacity: 0;
   }
-  .navMenu__inside:hover {
-    visibility: visible !important;
-    opacity: 1 !important;
-  }
 }
 @media screen and (max-width: 1199px) {
   .navMenu__inside:not(.active) {
+    visibility: hidden;
     clip: rect(1px 1px 1px 1px);
     clip: rect(1px, 1px, 1px, 1px);
     position: absolute !important;
