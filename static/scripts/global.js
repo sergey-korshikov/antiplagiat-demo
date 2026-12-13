@@ -4136,8 +4136,12 @@
   // scripts/components/helpers/cookie.js
   var cookie = {
     get: (name) => {
-      let matches = document.cookie.match(new RegExp("(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, "\\$1") + "=([^;]*)"));
-      return matches ? decodeURIComponent(matches[1]) : void 0;
+      try {
+        const matches = document.cookie.match(new RegExp("(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, "\\$1") + "=([^;]*)"));
+        return matches ? decodeURIComponent(matches[1]) : void 0;
+      } catch (e11) {
+        return void 0;
+      }
     },
     set: (name, value, options = {}) => {
       options = __spreadValues({
@@ -8037,12 +8041,9 @@
       return;
     const demoCookiePath = banner.getAttribute("data-cookie-path");
     const cookieName = demoCookiePath ? "antiplagiat_demo_cookie_agreement" : "cookie_agreement";
-    if (demoCookiePath) {
-      if (cookie.get(cookieName) === "v1") {
-        banner.remove();
-        return;
-      }
-      banner.hidden = false;
+    if (cookie.get(cookieName) === "v1") {
+      banner.remove();
+      return;
     }
     button.addEventListener("click", () => {
       banner.remove();
@@ -8057,6 +8058,7 @@
         options.Secure = true;
       cookie.set(cookieName, "v1", options);
     }, { once: true });
+    banner.hidden = false;
   };
 
   // scripts/components/helpers/closeElements.js
